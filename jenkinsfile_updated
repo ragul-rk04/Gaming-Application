@@ -12,7 +12,7 @@ pipeline {
     stages {
         stage('SCM CHECKOUT') {
             steps {
-               git branch: 'master', url: 'https://github.com/ragul-rk04/git-10-26.git'
+               git branch: 'main', url: 'https://github.com/VM2322/Vivek-s-Gaming-Application'
             }
         }
     
