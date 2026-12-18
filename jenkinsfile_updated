@@ -16,7 +16,7 @@ pipeline {
             }
         }
     
-    stage('MAVEN COMPILE NEW') {
+    stage('MAVEN COMPILE') {
             steps {
                 sh "mvn compile"
             }
