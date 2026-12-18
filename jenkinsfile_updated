@@ -66,7 +66,12 @@ pipeline {
                }
             }
         } 
-    
+        stage('IMAGE SCANNING') {
+            steps {
+                sh "trivy image --format table -o trivy-image-report.html vm2322/gaming:latest "
+            }
+        }   
+        
         stage('DOCKER DEPLOY') {
             steps {
                 sh "docker run -d -p 8090:8080 vm2322/gaming:latest"
